@@ -105,8 +105,8 @@ Open `http://localhost:5173` in your browser.
 ## Deployment
 
 - Platform: Render
-- Backend URL: To be added after deployment
-- Frontend URL: To be added after deployment
+- Frontend: https://fsd3-mt2-frontend-j9us.onrender.com
+- Backend: https://fsd3-mt2-backend-fw8z.onrender.com
 
 ## Author
 
